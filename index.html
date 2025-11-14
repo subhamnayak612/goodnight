@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>project 1</title>
+</head>
+<style>
+    div{
+        background-color: rgb(184, 63, 99);
+        height: 100px;
+        width: 300px;
+        align-items: center;
+        justify-content: center;
+        display: flex;
+        border-radius:50rem;
+        
+        margin-top: 8cm;
+        margin-left:15cm; 
+
+  
+
+    }
+    label{
+        background-color: rgb(184, 28, 187);
+    }
+</style>
+<body>
+    <div>
+    <label for="name">YOUR NAME:</label>
+    <input type="text"id="name"placeholder=" your beautifull name"required>
+   <button onclick="nextPage()">Submit</button>
+    </div>
+
+   <script>
+function nextPage() {
+  let n = document.getElementById("name").value;
+  localStorage.setItem("username", n);   // save name
+  window.location.href = "next.html";    // go to next page
+}
+</script>
+
+</body>
+</html>

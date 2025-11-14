@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    h1{
+     text-align: center;
+     margin-top: 8cm;
+     color: yellow;
+     text-decoration: double;
+     text-decoration-thickness: var(300px);
+    }
+    body{
+    background-image:url("940.gif");
+    }
+</style>
+<body>
+
+
+<h1 id="showName"></h1>
+
+<script>
+  let user = localStorage.getItem("username"); // get name
+  document.getElementById("showName").textContent = "goodnight " + user;
+</script>
+
+
+
+</body>
+</html>
